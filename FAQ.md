@@ -1,5 +1,3 @@
-# FAQ
-
 ### Why Golang?
 I think Golang is my favorite language for web based applications, so that's why I picked it. Also it's fasted
 
